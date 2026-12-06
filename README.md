@@ -1,12 +1,9 @@
-## Hi, I'm Kinski
+### About me
 
-IT systems engineer working on identity and access, automation, infrastructure as code, and agentic workflows.
-
-- **Productivity nerd.** I organize my life with a to-do list and create automations to offload mundane work.
-- **Lifelong learner.** I believe it's never too late to learn, and I love helping others do the same.
-- **Multilingual ex-translator.** Fluent in English, Cantonese, and Mandarin.
-- **Accessibility advocate.** I dream of an internet accessible to all.
-- **Adventurer.** Aerialist, rock climber (aka professional crash mat tester).
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
+  <img src="assets/about-light.svg" alt="Productivity nerd. I organize my life with a to-do list and create automations to offload mundane work. Lifelong learner. I believe it's never too late to learn, and I love helping others do the same. Multilingual ex-translator. Fluent in English, Cantonese, and Mandarin. Accessibility advocate. I dream of an internet accessible to all. Adventurer. Aerialist, rock climber (aka professional crash mat tester)." width="100%" />
+</picture>
 
 <img src="assets/contour.svg" alt="" width="100%" />
 
