@@ -24,8 +24,14 @@ def fetch_weeks(login: str) -> tuple[int, list[Week]]:
         data=json.dumps({"query": QUERY, "variables": {"login": login}}).encode(),
         headers={"Authorization": f"bearer {os.environ['GITHUB_TOKEN']}"},
     )
-    with urllib.request.urlopen(request) as response:
-        calendar = json.load(response)["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+    with urllib.request.urlopen(request, timeout=30) as response:
+        payload = json.load(response)
+
+    user = (payload.get("data") or {}).get("user")
+    if user is None:
+        raise SystemExit(f"GitHub GraphQL returned no user for {login}: {payload.get('errors')}")
+
+    calendar = user["contributionsCollection"]["contributionCalendar"]
     weeks = [
         (week["contributionDays"][0]["date"], sum(d["contributionCount"] for d in week["contributionDays"]))
         for week in calendar["weeks"]
@@ -72,7 +78,7 @@ def render(total: int, weeks: list[Week]) -> str:
     front = ridge_points(smooth(counts, 1))
     # shifted so the distant range peeks out between the front peaks
     back = [(min(x + 36, WIDTH), BASE - (BASE - y) * 0.8 - 12) for x, y in ridge_points(smooth(counts, 3))]
-    summit_index = max(range(len(front)), key=lambda i: BASE - front[i][1])
+    summit_index = max(range(len(counts)), key=counts.__getitem__)
     sx, sy = front[summit_index]
     summit_week = datetime.date.fromisoformat(weeks[summit_index][0]).strftime("%b %-d, %Y")
     return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -30 {WIDTH + 24} {HEIGHT + 30}" role="img" aria-label="{total} GitHub contributions in the last year, drawn as a mountain ridge. Busiest week: {summit_week}.">
