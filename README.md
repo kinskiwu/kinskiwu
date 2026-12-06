@@ -1,22 +1,21 @@
-### About Me
+## Hi, I'm Kinski
 
-- **📋 Productivity Nerd:** I organize my life with a to-do list and create automations to offload mundane work
-- **👩🏻‍🏫 Lifelong Learner:** I believe it’s never too late to learn, and I love helping others do the same
-- **🗣️ Multilingual & Ex-Translator:** Fluent in English, Cantonese, and Mandarin
-- **🌍 Accessibility Advocate:** I dream of the internet accessible to all
-- **🧗 Adventurer:** Aerialist, rock climber (aka professional crash mat tester)
+IT systems engineer working on identity and access, automation, infrastructure as code, and agentic workflows.
 
-<img src="assets/contour.svg" alt="" width="100%" />
-
-### Elevation Gain
-
-<img src="assets/ridge.svg" alt="My GitHub contributions over the last 12 months, drawn as a mountain ridge" width="100%" />
+- **Productivity nerd.** I organize my life with a to-do list and create automations to offload mundane work.
+- **Lifelong learner.** I believe it's never too late to learn, and I love helping others do the same.
+- **Multilingual ex-translator.** Fluent in English, Cantonese, and Mandarin.
+- **Accessibility advocate.** I dream of an internet accessible to all.
+- **Adventurer.** Aerialist, rock climber (aka professional crash mat tester).
 
 <img src="assets/contour.svg" alt="" width="100%" />
 
-### Toolbox
+### I work with
 
-<img src="assets/kit.svg" alt="Toolbox. IAM and Automation: Okta, Okta Workflows, Auth0, Terraform, Python, JavaScript, TypeScript, Firebase, Vanta, Jamf. DevOps and Cloud: Google Cloud, AWS, Docker, Git, GitHub Actions, Datadog. Web and Data: React, FastAPI, Node.js, Express, HTML, CSS, Sass, SQL, PostgreSQL, MongoDB, Firestore, Redis, Cloud Storage, pytest, Jest, Vitest, Cypress. AI Tooling: Claude Code, Codex, Cursor, Gemini, Copilot, LangChain, LangGraph." width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/kit-dark.svg">
+  <img src="assets/kit-light.svg" alt="I work with. IAM and Automation: Okta, Okta Workflows, Auth0, Terraform, Python, JavaScript, TypeScript, Firebase, Vanta, Jamf. DevOps and Cloud: Google Cloud, AWS, Docker, Git, GitHub Actions, Datadog. Web and Data: React, FastAPI, Node.js, Express, HTML, CSS, Sass, SQL, PostgreSQL, MongoDB, Firestore, Redis, Cloud Storage, pytest, Jest, Vitest, Cypress. AI Tooling: Claude Code, Codex, Cursor, Gemini, Copilot, LangChain, LangGraph." width="100%" />
+</picture>
 
 <img src="assets/contour.svg" alt="" width="100%" />
 
@@ -24,10 +23,8 @@
 
 <a href="https://github.com/orgs/ToolJet/projects/16/views/2"><img src="https://logo-badges.tooljet.com/Template-Template-Badge.svg" alt="ToolJet Template Trailblazer" /></a>
 
-<img src="assets/contour.svg" alt="" width="100%" />
-
 ### Connect
 
-Would love to connect with fellow code poets, productivity nerds, accessibility advocates, or anyone passionate about using tech for positive change
+Would love to connect with fellow code poets, productivity nerds, accessibility advocates, or anyone passionate about using tech for positive change.
 
 <a href="https://www.linkedin.com/in/kinskiwu/"><img src="assets/linkedin.svg" alt="LinkedIn" /></a>
