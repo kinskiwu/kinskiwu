@@ -1,10 +1,10 @@
-## IT systems engineer bringing software engineering to IAM, automation and agentic workflows
+### About Me
 
 - **📋 Productivity Nerd:** I organize my life with a to-do list and create automations to offload mundane work
-- **👩🏻‍🏫 Enabler:** I believe it’s never too late to learn, so I create hands-on learning resources for others
+- **👩🏻‍🏫 Lifelong Learner:** I believe it’s never too late to learn, and I love helping others do the same
 - **🗣️ Multilingual & Ex-Translator:** Fluent in English, Cantonese, and Mandarin
-- **🧗 Adventurer:** Aerialist, rock climber (aka professional crash mat tester)
 - **🌍 Accessibility Advocate:** I dream of the internet accessible to all
+- **🧗 Adventurer:** Aerialist, rock climber (aka professional crash mat tester)
 
 <img src="assets/contour.svg" alt="" width="100%" />
 
