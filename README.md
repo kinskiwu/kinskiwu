@@ -1,6 +1,4 @@
-<img src="assets/banner.png" alt="Hong Kong mountains and harbor at sunset with the quote: It is never too late to be what you might have been, George Eliot" width="100%" />
-
-IT systems engineer bringing software engineering to IAM, automation and agentic workflows.
+## IT systems engineer bringing software engineering to IAM, automation and agentic workflows
 
 - **📋 Productivity Nerd:** I organize my life with a to-do list and create automations to offload mundane work
 - **👩🏻‍🏫 Enabler:** I believe it’s never too late to learn, so I create hands-on learning resources for others
