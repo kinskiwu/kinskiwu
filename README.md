@@ -1,10 +1,8 @@
 ### About me
 
-I noodle with ideas, tinker with systems, and automate things that are too boring to do twice.
+I noodle with ideas, tinker with systems, and automate things that are too boring to do twice. I’m curious about pretty much everything and like making tech more useful, accessible, and less annoying.
 
-I speak English, Cantonese, Mandarin, JavaScript, Python, and Terraform. Fluency depends on the day’s caffeine level and who—or what—I’m talking to.
-
-I’m always learning something new and sharing what I discover along the way. I care about making technology useful, accessible, and a little less annoying.
+I speak English, Cantonese, Mandarin, JavaScript, Python, and Terraform. Fluency depends on the day’s caffeine level ☕ and who—or what—I’m talking to.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contour-dark.svg">
