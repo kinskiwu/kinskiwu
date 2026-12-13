@@ -1,9 +1,10 @@
 ### About me
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
-  <img src="assets/about-light.svg" alt="Productivity nerd. I organize my life with a to-do list and create automations to offload mundane work. Lifelong learner. I believe it's never too late to learn, and I love helping others do the same. Multilingual ex-translator. Fluent in English, Cantonese, and Mandarin. Accessibility advocate. I dream of an internet accessible to all. Adventurer. Aerialist, rock climber (aka professional crash mat tester)." width="100%" />
-</picture>
+I noodle with ideas, tinker with systems, and automate things that are too boring to do twice.
+
+I speak English, Cantonese, Mandarin, JavaScript, Python, and Terraform. Fluency depends on the day’s caffeine level and who—or what—I’m talking to.
+
+I’m always learning something new and sharing what I discover along the way. I care about making technology useful, accessible, and a little less annoying.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/contour-dark.svg">
