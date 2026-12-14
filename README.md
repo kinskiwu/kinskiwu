@@ -24,9 +24,3 @@ I speak English, Cantonese, Mandarin, JavaScript, Python, and Terraform. Fluency
 ### Open Source
 
 <a href="https://github.com/orgs/ToolJet/projects/16/views/2"><img src="https://logo-badges.tooljet.com/Template-Template-Badge.svg" alt="ToolJet Template Trailblazer" /></a>
-
-### Connect
-
-Would love to connect with fellow code poets, productivity nerds, accessibility advocates, or anyone passionate about using tech for positive change.
-
-<a href="https://www.linkedin.com/in/kinskiwu/"><img src="assets/linkedin.svg" alt="LinkedIn" /></a>
